@@ -8,6 +8,10 @@ I still do not understand what the proof really shows, and it appears to me that
 
 Newest first. I'll add more here as they come out.
 
+## What next for the Millennium Prizes?
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/pPIfPh8VCcI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 ## "No-one was close to solving The Riemann Hypothesis"
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/FMJrEzK1wz4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
