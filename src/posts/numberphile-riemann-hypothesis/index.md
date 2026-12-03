@@ -8,6 +8,10 @@ I still do not understand what the proof really shows, and it appears to me that
 
 Newest first. I'll add more here as they come out.
 
+## Can We Trust an AI Proof of the Riemann Hypothesis? (Computerphile)
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/2xupbb_ULxg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 ## What next for the Millennium Prizes?
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/pPIfPh8VCcI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
