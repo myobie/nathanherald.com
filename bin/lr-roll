@@ -225,6 +225,7 @@ if $SUGGEST && [ -n "$FOLDER" ] && [ -z "$ALBUM" ] && [ -z "$ALBUM_ID" ]; then
   awk -F'\t' -v folder="$FOLDER" '
     $2 == "" { if (!($1 in seen)) { seen[$1] = 1; albums[++na] = $1 }; empty[$1] = 1; next }
     { b = $2; sub(/\.[^.]*$/, "", b)
+      if (match(b, /-[A-Za-z0-9]{2,8}$/) && substr(b, RSTART) ~ /[A-Za-z]/) b = substr(b, 1, RSTART - 1)   # some labs add a random suffix: 70842-007084210001-RkSK
       p = (b ~ /^[0-9][0-9-]{3,}[0-9]{4}$/) ? substr(b, 1, length(b) - 4) : "(not lab-named)"
       if (!($1 in seen)) { seen[$1] = 1; albums[++na] = $1 }
       cnt[$1]++; if ($3 < 1) un[$1]++
@@ -352,17 +353,18 @@ if $SUGGEST; then
   # Lab scans are often named <order/roll number><4 digit frame>.tif (e.g.
   # 000464210001.tif). When most of the album looks like that, each number
   # prefix is one roll, which beats guessing from scan times.
-  lab="$(awk -F'\t' '{ b = $3; sub(/\.[^.]*$/, "", b) } b ~ /^[0-9][0-9-]{3,}[0-9]{4}$/ { n++ } END { print (NR > 0 && n / NR >= 0.8) ? 1 : 0 }' <<<"$all")"
+  lab="$(awk -F'\t' '{ b = $3; sub(/\.[^.]*$/, "", b); if (match(b, /-[A-Za-z0-9]{2,8}$/) && substr(b, RSTART) ~ /[A-Za-z]/) b = substr(b, 1, RSTART - 1) } b ~ /^[0-9][0-9-]{3,}[0-9]{4}$/ { n++ } END { print (NR > 0 && n / NR >= 0.8) ? 1 : 0 }' <<<"$all")"
   if [ "$lab" = 1 ]; then
     echo
     echo "Lab-style filenames, one roll per number prefix:"
     awk -F'\t' -v album="$ALBUM" '
-      { b = $3; sub(/\.[^.]*$/, "", b)
+      { b = $3; sub(/\.[^.]*$/, "", b); o = b   # o: the real name, for --from/--to
+        if (match(b, /-[A-Za-z0-9]{2,8}$/) && substr(b, RSTART) ~ /[A-Za-z]/) b = substr(b, 1, RSTART - 1)
         if (b !~ /^[0-9][0-9-]{3,}[0-9]{4}$/) { other++; next }
         p = substr(b, 1, length(b) - 4)
-        if (!(p in n)) { order[++k] = p; lo[p] = b; hi[p] = b }
+        if (!(p in n)) { order[++k] = p; lo[p] = o; hi[p] = o }
         n[p]++; if ($5 < 1) u[p]++
-        if (b < lo[p]) lo[p] = b; if (b > hi[p]) hi[p] = b }
+        if (b < lb[p] || lb[p] == "") { lb[p] = b; lo[p] = o }; if (b > hb[p]) { hb[p] = b; hi[p] = o } }
       END {
         for (i = 1; i <= k; i++) {
           p = order[i]
@@ -416,7 +418,7 @@ COUNT="$(jq length <<<"$FRAMES_JSON")"
 
 # A roll album holding lab scans from more than one lab roll usually means a
 # frame was sorted into the wrong album. Warn, since it's a photo question.
-lab_rolls="$(jq -r '[.[] | .filename | sub("\\.[^.]*$"; "") | select(test("^[0-9][0-9-]{3,}[0-9]{4}$")) | .[0:-4]] | unique | join(", ")' <<<"$FRAMES_JSON")"
+lab_rolls="$(jq -r '[.[] | .filename // "" | sub("\\.[^.]*$"; "") | sub("-(?=[A-Za-z0-9]{0,7}[A-Za-z])[A-Za-z0-9]{2,8}$"; "") | select(test("^[0-9][0-9-]{3,}[0-9]{4}$")) | .[0:-4]] | unique | join(", ")' <<<"$FRAMES_JSON")"
 case "$lab_rolls" in *,*) echo "⚠️  these frames come from more than one lab roll ($lab_rolls); check the album's sorting" >&2 ;; esac
 
 # Nathan rates every frame when he's done going through a roll, so an
