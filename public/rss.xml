@@ -69,7 +69,7 @@ then shut down – how can I make that impossible this time?&lt;/p&gt;
 &lt;pre&gt;&lt;span class="wx-tl-cmd"&gt;$ wx timeline --from 2026-11-26&lt;/span&gt;
 &lt;span class="wx-tl-quiet"&gt;From build plan to App Store in 25 days&lt;/span&gt;
 &lt;span class="wx-tl-rule"&gt;- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -&lt;/span&gt;
-&lt;span&gt;&lt;span class="wx-tl-date"&gt;2026-11-26&lt;/span&gt;  [&lt;span class="wx-tl-mark"&gt;#&lt;/span&gt;.........................]  inital plan and build&lt;/span&gt;
+&lt;span&gt;&lt;span class="wx-tl-date"&gt;2026-11-26&lt;/span&gt;  [&lt;span class="wx-tl-mark"&gt;#&lt;/span&gt;.........................]  initial plan and build&lt;/span&gt;
 &lt;span&gt;&lt;span class="wx-tl-date"&gt;2026-11-29&lt;/span&gt;  [...&lt;span class="wx-tl-mark"&gt;#&lt;/span&gt;......................]  brunch with Julius&lt;/span&gt;
 &lt;span&gt;&lt;span class="wx-tl-date"&gt;2026-12-02&lt;/span&gt;  [......&lt;span class="wx-tl-mark"&gt;#&lt;/span&gt;...................]  server's first email&lt;/span&gt;
 &lt;span&gt;&lt;span class="wx-tl-date"&gt;2026-12-04&lt;/span&gt;  [........&lt;span class="wx-tl-mark"&gt;#&lt;/span&gt;.................]  first TestFlight build&lt;/span&gt;
@@ -108,7 +108,7 @@ it off to the races.&lt;/li&gt;
 hadn’t had time to test the Wxnderlist apps so I quickly loaded the iOS
 build on my phone and then I showed him the iOS app and it worked over
 &lt;a href="https://tailscale.com"&gt;Tailscale&lt;/a&gt; to the server on my Mac.
-Julius got nerd sniped by it, we worked for an hour or two at his place
+Julius got nerd sniped by it, we worked for at least 4 hours at his place
 on some more refined designs. That evening I registered wxnderlist.app
 and Julius shared his first UI exploration as a Claude design
 artifact.&lt;/li&gt;
@@ -154,8 +154,8 @@ worked on it when we had time, we’ve kept it fun, and it all happened
 way more quickly than either of us imagined possible.&lt;/p&gt;
 &lt;p&gt;And while there is still a lot to do, we are proud of what we
 accomplished so quickly. There are still lots of bugs and annoyances.
-The coding agents don’t solve very problem for you, but they do make it
-possible for you to root out and solve very issue if you put in the time
+The coding agents don’t solve every problem for you, but they do make it
+possible for you to root out and solve every issue if you put in the time
 and sweat.&lt;/p&gt;
 &lt;p&gt;To keep it alive forever: it is &lt;a
 href="https://github.com/myobie/wxnderlist"&gt;fully open source&lt;/a&gt;, MIT

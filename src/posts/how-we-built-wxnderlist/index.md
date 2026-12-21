@@ -40,7 +40,7 @@ And how can it live forever this time? Last time it was sold, and then shut down
 <pre><span class="wx-tl-cmd">$ wx timeline --from 2026-11-26</span>
 <span class="wx-tl-quiet">From build plan to App Store in 25 days</span>
 <span class="wx-tl-rule">- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -</span>
-<span><span class="wx-tl-date">2026-11-26</span>  [<span class="wx-tl-mark">#</span>.........................]  inital plan and build</span>
+<span><span class="wx-tl-date">2026-11-26</span>  [<span class="wx-tl-mark">#</span>.........................]  initial plan and build</span>
 <span><span class="wx-tl-date">2026-11-29</span>  [...<span class="wx-tl-mark">#</span>......................]  brunch with Julius</span>
 <span><span class="wx-tl-date">2026-12-02</span>  [......<span class="wx-tl-mark">#</span>...................]  server's first email</span>
 <span><span class="wx-tl-date">2026-12-04</span>  [........<span class="wx-tl-mark">#</span>.................]  first TestFlight build</span>
@@ -69,7 +69,7 @@ And how can it live forever this time? Last time it was sold, and then shut down
 - **Nov 26, 9:29:** first dictation to Claude Code: “I used to work on a to-do list app, and I want to actually recreate it…” for iPhone, Mac, web and maybe Android, plus the server
 - **Nov 26, 9:32:** the long dictation on how the old app stored and synced data, reciting everything I can remember
 - **Nov 26, 16:22:** first commit, “Initial design docs and Phoenix scaffold”, then I did a long plan mode with Opus 5.5 and set it off to the races.
-- **Nov 29, 11:00:** brunch with [Julius](https://www.threads.com/@julius.yanik) (and Jenny); I hadn’t had time to test the Wxnderlist apps so I quickly loaded the iOS build on my phone and then I showed him the iOS app and it worked over [Tailscale](https://tailscale.com) to the server on my Mac. Julius got nerd sniped by it, we worked for an hour or two at his place on some more refined designs. That evening I registered wxnderlist.app and Julius shared his first UI exploration as a Claude design artifact.
+- **Nov 29, 11:00:** brunch with [Julius](https://www.threads.com/@julius.yanik) (and Jenny); I hadn’t had time to test the Wxnderlist apps so I quickly loaded the iOS build on my phone and then I showed him the iOS app and it worked over [Tailscale](https://tailscale.com) to the server on my Mac. Julius got nerd sniped by it, we worked for at least 4 hours at his place on some more refined designs. That evening I registered wxnderlist.app and Julius shared his first UI exploration as a Claude design artifact.
 - **Nov 30:** Julius shared the app icon exploration, this really made me motivated to make this real
 - **Dec 2:** server sent its first email
 - **Dec 4:** first TestFlight build; started tracking Wx work in Wx; Julius made a coming soon page
@@ -87,7 +87,7 @@ And how can it live forever this time? Last time it was sold, and then shut down
 
 Basically I did one long dictation to Opus with all I could remember about the domain entities, the sync, the information architecture, the way invites worked, etc and it worked for a day and a half and popped out a working [Elixir/Phoenix](https://github.com/phoenixframework/phoenix) server + web, Mac, and iOS apps. I loaded the iOS app onto my phone to show [Julius](https://www.threads.com/@julius.yanik), my friend and colleague who I worked with both at Wunderlist and Shareup/new.space, and he was astounded and nerd sniped and wanted to help make it really special, to get the design just right. And so that’s what we’ve done together for the last few weeks. We’ve worked on it when we had time, we’ve kept it fun, and it all happened way more quickly than either of us imagined possible.
 
-And while there is still a lot to do, we are proud of what we accomplished so quickly. There are still lots of bugs and annoyances. The coding agents don’t solve very problem for you, but they do make it possible for you to root out and solve very issue if you put in the time and sweat.
+And while there is still a lot to do, we are proud of what we accomplished so quickly. There are still lots of bugs and annoyances. The coding agents don’t solve every problem for you, but they do make it possible for you to root out and solve every issue if you put in the time and sweat.
 
 To keep it alive forever: it is [fully open source](https://github.com/myobie/wxnderlist), MIT FTW, and self-hostable. I run a production service you can use for free that has limits on file sizes and stuff. Run your own, and you set the limits. We’ve added a tip jar in the iOS app if you want to support us and/or the service.
 
