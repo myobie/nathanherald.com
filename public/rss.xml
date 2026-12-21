@@ -4,7 +4,7 @@
     <title>nathanherald.com feed</title>
     <link>https://nathanherald.com/</link>
     <description>Recent posts from nathanherald.com</description>
-    <lastBuildDate>Mon, 21 Dec 2026 16:58:54 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:50:00 +0100</lastBuildDate>
 
     <item>
       <title>How we built Wxnderlist in 3 and ½ weeks</title>
@@ -12,8 +12,8 @@
       <pubDate>Mon, 21 Dec 2026 16:58:41 +0100</pubDate>
       <guid isPermaLink="true">https://nathanherald.com/posts/how-we-built-wxnderlist/</guid>
       <description>&lt;p&gt;I’ve been wanting to do this for a long time and I finally just sat
-down to do it. Now we all have little coding gods in our pockets, so I
-figured how hard can it be. 😅&lt;/p&gt;
+down to do it. We now all have little coding gods in our pockets, so I
+figured “how hard can it be?” 😅&lt;/p&gt;
 &lt;h2 id="history"&gt;History&lt;/h2&gt;
 &lt;p&gt;13 years ago I moved to Berlin to work on a &lt;a
 href="https://en.wikipedia.org/wiki/Wunderlist"&gt;to-do list app&lt;/a&gt;. We
@@ -33,7 +33,7 @@ the ground floor. It was a fun way to organize the teams.&lt;/p&gt;
 “incremental sync.” The app teams were just doing a full download of all
 the data every time. The incremental version was &lt;em&gt;coming soon&lt;/em&gt;
 even tho we didn’t have an idea how, we just kept optimistic we’d figure
-it out. They were a &lt;a href="https://rubyonrails.org"&gt;Rails&lt;/a&gt; shop and
+it out. We were a &lt;a href="https://rubyonrails.org"&gt;Rails&lt;/a&gt; shop and
 Rails had recently added &lt;a
 href="https://guides.rubyonrails.org/caching_with_rails.html#russian-doll-caching"&gt;Russian
 doll caching&lt;/a&gt; and my friend and colleague Ben suggested we do
@@ -43,20 +43,20 @@ answer.&lt;/p&gt;
 “touches” up the tree of our entities: subtask → task → list → members →
 users.&lt;/p&gt;
 &lt;p&gt;Then to check for changes, you can see if your user had “been
-touched”, if it had, check your memberships, then those lists, then
-tasks, etc.&lt;/p&gt;
+touched” (I know, I know), if it had, check your memberships, then those
+lists, then tasks, etc.&lt;/p&gt;
 &lt;p&gt;This worked really well.&lt;/p&gt;
 &lt;p&gt;We had many more months of work and issues, we had to do lots of load
 testing, we broke our system in every possible way before we launched it
 publicly, then version 3 launched and it luckily was a success.
 Eventually we got the attention of Microsoft and they bought the
-startup.&lt;/p&gt;
+startup. This all happened very quickly.&lt;/p&gt;
 &lt;p&gt;I remember many times seeing people at cafés or on the U-Bahn using
 it to plan stuff together. There’s nothing like seeing people loving
 what you’ve made to do cool stuff together.&lt;/p&gt;
 &lt;p&gt;Also, I like this touches up, sync down design and I’ve always wanted
 to document it in code at some point so there is a great example of it
-in the wild...&lt;/p&gt;
+out in the wild...&lt;/p&gt;
 &lt;p&gt;And I like the simplicity of the app, the fact that it’s simply about
 making lists, it isn’t trying to nag me to get things done. Gorgeous and
 simple. There isn’t really an app like that anymore...&lt;/p&gt;
@@ -97,21 +97,22 @@ then shut down – how can I make that impossible this time?&lt;/p&gt;
 
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Nov 26, 9:29:&lt;/strong&gt; first dictation to Claude Code: “I
-used to work on a to-do list app, and I want to actually recreate it…” for
-iPhone, Mac, web and maybe Android, plus the server&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Nov 26, 9:32:&lt;/strong&gt; the long dictation on how the old app
-stored and synced data, reciting everything I can remember&lt;/li&gt;
+used to work on a to-do list app, and I want to actually fully recreate
+it…” for iPhone, Mac, web and maybe Android, plus the server&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nov 26, 9:32:&lt;/strong&gt; a very long dictation on how the old
+app stored and synced data, reciting everything I can remember&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Nov 26, 16:22:&lt;/strong&gt; first commit, “Initial design docs
 and Phoenix scaffold”, then I did a long plan mode with Opus 5.5 and set
 it off to the races.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Nov 29, 11:00:&lt;/strong&gt; brunch with &lt;a href="https://www.threads.com/@julius.yanik"&gt;Julius&lt;/a&gt; (and Jenny); I
-hadn’t had time to test the Wxnderlist apps so I quickly loaded the iOS
-build on my phone and then I showed him the iOS app and it worked over
-&lt;a href="https://tailscale.com"&gt;Tailscale&lt;/a&gt; to the server on my Mac.
-Julius got nerd sniped by it, we worked for at least 4 hours at his place
-on some more refined designs. That evening I registered wxnderlist.app
-and Julius shared his first UI exploration as a Claude design
-artifact.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nov 29, 11:00:&lt;/strong&gt; brunch with &lt;a
+href="https://www.threads.com/@julius.yanik"&gt;Julius&lt;/a&gt;; I hadn’t had
+time to test the Wxnderlist apps so I quickly loaded the iOS build on my
+phone and then I showed him the iOS app and it worked over &lt;a
+href="https://tailscale.com"&gt;Tailscale&lt;/a&gt; to the server on my Mac.
+Julius got nerd sniped by it, we worked for at least 4 hours at his
+place on some more refined designs. That evening I registered
+wxnderlist.app and Julius shared his first UI exploration as a Claude
+design artifact.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Nov 30:&lt;/strong&gt; Julius shared the app icon exploration,
 this really made me motivated to make this real&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Dec 2:&lt;/strong&gt; server sent its first email&lt;/li&gt;
@@ -140,28 +141,30 @@ href="https://apps.apple.com/app/wxnderlist/id6844573358"&gt;released&lt;/a&gt;
 🚢&lt;/li&gt;
 &lt;li&gt;22 days from domain to release&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Basically I did one long dictation to Opus with all I could remember
-about the domain entities, the sync, the information architecture, the
-way invites worked, etc and it worked for a day and a half and popped
-out a working &lt;a
+&lt;p&gt;Basically I started with one long dictation to Opus with all I could
+remember about the domain entities, the sync, the information
+architecture, the way invites worked, the way we worked, the way we had
+native clients for every platform, how those worked, etc and it worked
+for a day and a half and popped out a working &lt;a
 href="https://github.com/phoenixframework/phoenix"&gt;Elixir/Phoenix&lt;/a&gt;
 server + web, Mac, and iOS apps. I loaded the iOS app onto my phone to
-show &lt;a href="https://www.threads.com/@julius.yanik"&gt;Julius&lt;/a&gt;, my friend and colleague who I worked with both at
-Wunderlist and Shareup/new.space, and he was astounded and nerd sniped
-and wanted to help make it really special, to get the design just right.
-And so that’s what we’ve done together for the last few weeks. We’ve
+show &lt;a href="https://www.threads.com/@julius.yanik"&gt;Julius&lt;/a&gt;, my
+friend and colleague who I worked with both at Wunderlist and
+Shareup/new.space, and he was astounded and nerd sniped and wanted to
+help make it really special, to get the design just right.&lt;/p&gt;
+&lt;p&gt;And so that’s what we’ve done together for the last few weeks. We’ve
 worked on it when we had time, we’ve kept it fun, and it all happened
 way more quickly than either of us imagined possible.&lt;/p&gt;
-&lt;p&gt;And while there is still a lot to do, we are proud of what we
+&lt;p&gt;And while there is still a lot to do, we are proud of what we’ve
 accomplished so quickly. There are still lots of bugs and annoyances.
-The coding agents don’t solve every problem for you, but they do make it
-possible for you to root out and solve every issue if you put in the time
-and sweat.&lt;/p&gt;
+The coding agents don’t solve every problem for you. But they do make it
+possible for you to root out and solve every issue if you put in the
+time and sweat.&lt;/p&gt;
 &lt;p&gt;To keep it alive forever: it is &lt;a
 href="https://github.com/myobie/wxnderlist"&gt;fully open source&lt;/a&gt;, MIT
 FTW, and self-hostable. I run a production service you can use for free
 that has limits on file sizes and stuff. Run your own, and you set the
-limits. We’ve added a tip jar in the iOS app if you want to support us
+limits. We’ve added a tip jar in the iOS app, if you want to support us
 and/or the service.&lt;/p&gt;
 &lt;p&gt;And it isn’t &lt;em&gt;exactly&lt;/em&gt; like the old app, because times have
 changed, we have freaking Liquid Glass now…&lt;/p&gt;
@@ -169,9 +172,10 @@ changed, we have freaking Liquid Glass now…&lt;/p&gt;
 it all this time, where would it be today?&lt;/strong&gt; How would it work,
 and what would it look like?&lt;/p&gt;
 &lt;p&gt;And so that is how we’ve decided to answer the hard questions of what
-to keep the same vs what to maybe change. If you disagree, then please
-email &lt;a href="mailto:support@wxnderlist.app"&gt;support@wxnderlist.app&lt;/a&gt;
-anytime. It comes directly to me.&lt;/p&gt;
+to keep the same vs what to maybe change. If you disagree with any of
+our decisions, then please email &lt;a
+href="mailto:support@wxnderlist.app"&gt;support@wxnderlist.app&lt;/a&gt; anytime.
+It comes directly to me.&lt;/p&gt;
 &lt;p&gt;The app is very full-featured already, so the next couple weeks are
 all about polish, nailing every animation, every icon, every screen,
 every little thing.&lt;/p&gt;

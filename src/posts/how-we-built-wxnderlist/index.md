@@ -1,10 +1,10 @@
 ---
 title: "How we built Wxnderlist in 3 and ½ weeks"
 date: 2026-12-21T16:53:30+01:00
-description: "Thirteen years after working on a to-do list app I loved, Julius and I brought it back with coding agents, open source and self-hostable so it can live forever this time."
+description: "Thirteen years after working on a to-do list app we loved, Julius and I brought it back…"
 ---
 
-I’ve been wanting to do this for a long time and I finally just sat down to do it. Now we all have little coding gods in our pockets, so I figured how hard can it be. 😅
+I’ve been wanting to do this for a long time and I finally just sat down to do it. We now all have little coding gods in our pockets, so I figured “how hard can it be?” 😅
 
 ## History
 
@@ -12,19 +12,19 @@ I’ve been wanting to do this for a long time and I finally just sat down to do
 
 We were all hands on deck and completely rewrote the backend servers + the data storage, data sync, invite flow, and more inside each of the native clients (Mac, iOS, Windows, Android, and Web were all discrete teams of 3+ people). Plus this was the big iOS 7 redesign time, so iOS was really a huge rewrite. This big rewrite took at least 13 months, from what I can remember. We were based in an apartment building which was fun, like iOS was in one apartment upstairs while “backend” was on the ground floor. It was a fun way to organize the teams.
 
-We worked for 2 or 3 months not really knowing how to solve “incremental sync.” The app teams were just doing a full download of all the data every time. The incremental version was *coming soon* even tho we didn’t have an idea how, we just kept optimistic we’d figure it out. They were a [Rails](https://rubyonrails.org) shop and Rails had recently added [Russian doll caching](https://guides.rubyonrails.org/caching_with_rails.html#russian-doll-caching) and my friend and colleague Ben suggested we do “matryoshka sync” for incrementally syncing. This turned out to be the answer.
+We worked for 2 or 3 months not really knowing how to solve “incremental sync.” The app teams were just doing a full download of all the data every time. The incremental version was *coming soon* even tho we didn’t have an idea how, we just kept optimistic we’d figure it out. We were a [Rails](https://rubyonrails.org) shop and Rails had recently added [Russian doll caching](https://guides.rubyonrails.org/caching_with_rails.html#russian-doll-caching) and my friend and colleague Ben suggested we do “matryoshka sync” for incrementally syncing. This turned out to be the answer.
 
 Rails had a “touch” DSL for ActiveRecord and so we implemented “touches” up the tree of our entities: subtask → task → list → members → users.
 
-Then to check for changes, you can see if your user had “been touched”, if it had, check your memberships, then those lists, then tasks, etc.
+Then to check for changes, you can see if your user had “been touched” (I know, I know), if it had, check your memberships, then those lists, then tasks, etc.
 
 This worked really well.
 
-We had many more months of work and issues, we had to do lots of load testing, we broke our system in every possible way before we launched it publicly, then version 3 launched and it luckily was a success. Eventually we got the attention of Microsoft and they bought the startup.
+We had many more months of work and issues, we had to do lots of load testing, we broke our system in every possible way before we launched it publicly, then version 3 launched and it luckily was a success. Eventually we got the attention of Microsoft and they bought the startup. This all happened very quickly.
 
 I remember many times seeing people at cafés or on the U-Bahn using it to plan stuff together. There’s nothing like seeing people loving what you’ve made to do cool stuff together.
 
-Also, I like this touches up, sync down design and I’ve always wanted to document it in code at some point so there is a great example of it in the wild...
+Also, I like this touches up, sync down design and I’ve always wanted to document it in code at some point so there is a great example of it out in the wild...
 
 And I like the simplicity of the app, the fact that it’s simply about making lists, it isn’t trying to nag me to get things done. Gorgeous and simple. There isn’t really an app like that anymore...
 
@@ -66,10 +66,10 @@ And how can it live forever this time? Last time it was sold, and then shut down
 .wx-timeline .wx-tl-now .wx-tl-date { opacity: 1; }
 </style>
 
-- **Nov 26, 9:29:** first dictation to Claude Code: “I used to work on a to-do list app, and I want to actually recreate it…” for iPhone, Mac, web and maybe Android, plus the server
-- **Nov 26, 9:32:** the long dictation on how the old app stored and synced data, reciting everything I can remember
+- **Nov 26, 9:29:** first dictation to Claude Code: “I used to work on a to-do list app, and I want to actually fully recreate it…” for iPhone, Mac, web and maybe Android, plus the server
+- **Nov 26, 9:32:** a very long dictation on how the old app stored and synced data, reciting everything I can remember
 - **Nov 26, 16:22:** first commit, “Initial design docs and Phoenix scaffold”, then I did a long plan mode with Opus 5.5 and set it off to the races.
-- **Nov 29, 11:00:** brunch with [Julius](https://www.threads.com/@julius.yanik) (and Jenny); I hadn’t had time to test the Wxnderlist apps so I quickly loaded the iOS build on my phone and then I showed him the iOS app and it worked over [Tailscale](https://tailscale.com) to the server on my Mac. Julius got nerd sniped by it, we worked for at least 4 hours at his place on some more refined designs. That evening I registered wxnderlist.app and Julius shared his first UI exploration as a Claude design artifact.
+- **Nov 29, 11:00:** brunch with [Julius](https://www.threads.com/@julius.yanik); I hadn’t had time to test the Wxnderlist apps so I quickly loaded the iOS build on my phone and then I showed him the iOS app and it worked over [Tailscale](https://tailscale.com) to the server on my Mac. Julius got nerd sniped by it, we worked for at least 4 hours at his place on some more refined designs. That evening I registered wxnderlist.app and Julius shared his first UI exploration as a Claude design artifact.
 - **Nov 30:** Julius shared the app icon exploration, this really made me motivated to make this real
 - **Dec 2:** server sent its first email
 - **Dec 4:** first TestFlight build; started tracking Wx work in Wx; Julius made a coming soon page
@@ -85,17 +85,19 @@ And how can it live forever this time? Last time it was sold, and then shut down
 - **Dec 21, around 8:20:** [released](https://apps.apple.com/app/wxnderlist/id6844573358) 🚢
 - 22 days from domain to release
 
-Basically I did one long dictation to Opus with all I could remember about the domain entities, the sync, the information architecture, the way invites worked, etc and it worked for a day and a half and popped out a working [Elixir/Phoenix](https://github.com/phoenixframework/phoenix) server + web, Mac, and iOS apps. I loaded the iOS app onto my phone to show [Julius](https://www.threads.com/@julius.yanik), my friend and colleague who I worked with both at Wunderlist and Shareup/new.space, and he was astounded and nerd sniped and wanted to help make it really special, to get the design just right. And so that’s what we’ve done together for the last few weeks. We’ve worked on it when we had time, we’ve kept it fun, and it all happened way more quickly than either of us imagined possible.
+Basically I started with one long dictation to Opus with all I could remember about the domain entities, the sync, the information architecture, the way invites worked, the way we worked, the way we had native clients for every platform, how those worked, etc and it worked for a day and a half and popped out a working [Elixir/Phoenix](https://github.com/phoenixframework/phoenix) server + web, Mac, and iOS apps. I loaded the iOS app onto my phone to show [Julius](https://www.threads.com/@julius.yanik), my friend and colleague who I worked with both at Wunderlist and Shareup/new.space, and he was astounded and nerd sniped and wanted to help make it really special, to get the design just right. 
 
-And while there is still a lot to do, we are proud of what we accomplished so quickly. There are still lots of bugs and annoyances. The coding agents don’t solve every problem for you, but they do make it possible for you to root out and solve every issue if you put in the time and sweat.
+And so that’s what we’ve done together for the last few weeks. We’ve worked on it when we had time, we’ve kept it fun, and it all happened way more quickly than either of us imagined possible.
 
-To keep it alive forever: it is [fully open source](https://github.com/myobie/wxnderlist), MIT FTW, and self-hostable. I run a production service you can use for free that has limits on file sizes and stuff. Run your own, and you set the limits. We’ve added a tip jar in the iOS app if you want to support us and/or the service.
+And while there is still a lot to do, we are proud of what we’ve accomplished so quickly. There are still lots of bugs and annoyances. The coding agents don’t solve every problem for you. But they do make it possible for you to root out and solve every issue if you put in the time and sweat.
+
+To keep it alive forever: it is [fully open source](https://github.com/myobie/wxnderlist), MIT FTW, and self-hostable. I run a production service you can use for free that has limits on file sizes and stuff. Run your own, and you set the limits. We’ve added a tip jar in the iOS app, if you want to support us and/or the service.
 
 And it isn’t *exactly* like the old app, because times have changed, we have freaking Liquid Glass now…
 
 So I’ve tried to just imagine **what if we had kept working on it all this time, where would it be today?** How would it work, and what would it look like?
 
-And so that is how we’ve decided to answer the hard questions of what to keep the same vs what to maybe change. If you disagree, then please email <support@wxnderlist.app> anytime. It comes directly to me.
+And so that is how we’ve decided to answer the hard questions of what to keep the same vs what to maybe change. If you disagree with any of our decisions, then please email <support@wxnderlist.app> anytime. It comes directly to me.
 
 The app is very full-featured already, so the next couple weeks are all about polish, nailing every animation, every icon, every screen, every little thing.
 
