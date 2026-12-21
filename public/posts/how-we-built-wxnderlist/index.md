@@ -69,7 +69,7 @@ And how can it live forever this time? Last time it was sold, and then shut down
 - **Nov 26, 9:29:** first dictation to Claude Code: “I used to work on Wunderlist, and I want to actually recreate it…” for iPhone, Mac, web and maybe Android, plus the server
 - **Nov 26, 9:32:** the long dictation on how Wunderlist stored and synced data, reciting everything I can remember
 - **Nov 26, 16:22:** first commit, “Initial design docs and Phoenix scaffold”, then I did a long plan mode with Opus 5.5 and set it off to the races.
-- **Nov 29, 11:00:** brunch with Julius (and Jenny); I hadn’t had time to test the Wxnderlist apps so I quickly loaded the iOS build on my phone and then I showed him the iOS app and it worked over [Tailscale](https://tailscale.com) to the server on my Mac. Julius got nerd sniped by it, we worked for an hour or two at his place on some more refined designs. That evening I registered wxnderlist.app and Julius shared his first UI exploration as a Claude design artifact.
+- **Nov 29, 11:00:** brunch with [Julius](https://www.threads.com/@julius.yanik) (and Jenny); I hadn’t had time to test the Wxnderlist apps so I quickly loaded the iOS build on my phone and then I showed him the iOS app and it worked over [Tailscale](https://tailscale.com) to the server on my Mac. Julius got nerd sniped by it, we worked for an hour or two at his place on some more refined designs. That evening I registered wxnderlist.app and Julius shared his first UI exploration as a Claude design artifact.
 - **Nov 30:** Julius shared the app icon exploration, this really made me motivated to make this real
 - **Dec 2:** server sent its first email
 - **Dec 4:** first TestFlight build; started tracking Wx work in Wx; Julius made a coming soon page
