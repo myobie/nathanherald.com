@@ -4,7 +4,7 @@
     <title>nathanherald.com feed</title>
     <link>https://nathanherald.com/</link>
     <description>Recent posts from nathanherald.com</description>
-    <lastBuildDate>Mon, 21 Dec 2026 19:50:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:25:03 +0100</lastBuildDate>
 
     <item>
       <title>How we built Wxnderlist in 3 and ½ weeks</title>
@@ -14,6 +14,8 @@
       <description>&lt;p&gt;I’ve been wanting to do this for a long time and I finally just sat
 down to do it. We now all have little coding gods in our pockets, so I
 figured “how hard can it be?” 😅&lt;/p&gt;
+&lt;p&gt;I’ve written a bit of history first, but you can skip it and &lt;a
+href="#timeline"&gt;go straight to the 3.5 week timeline&lt;/a&gt;.&lt;/p&gt;
 &lt;h2 id="history"&gt;History&lt;/h2&gt;
 &lt;p&gt;13 years ago I moved to Berlin to work on a &lt;a
 href="https://en.wikipedia.org/wiki/Wunderlist"&gt;to-do list app&lt;/a&gt;. We
@@ -65,6 +67,7 @@ simple. There isn’t really an app like that anymore...&lt;/p&gt;
 then shut down – how can I make that impossible this time?&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h2 id="timeline"&gt;Timeline&lt;/h2&gt;
+
 &lt;figure class="wx-timeline"&gt;
 &lt;pre&gt;&lt;span class="wx-tl-cmd"&gt;$ wx timeline --from 2026-11-26&lt;/span&gt;
 &lt;span class="wx-tl-quiet"&gt;From build plan to App Store in 25 days&lt;/span&gt;

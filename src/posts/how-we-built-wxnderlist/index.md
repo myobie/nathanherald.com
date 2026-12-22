@@ -6,6 +6,8 @@ description: "Thirteen years after working on a to-do list app we loved, Julius 
 
 I’ve been wanting to do this for a long time and I finally just sat down to do it. We now all have little coding gods in our pockets, so I figured “how hard can it be?” 😅
 
+I’ve written a bit of history first, but you can skip it and [go straight to the 3.5 week timeline](#timeline).
+
 ## History
 
 13 years ago I moved to Berlin to work on a [to-do list app](https://en.wikipedia.org/wiki/Wunderlist). We were around 60 people at that time. They had previously released version 2 which had some technical issues but still was beloved by millions, and they were planning a version 3 to iron out the kinks. So I came to help get the data sync and related issues solved.
@@ -34,7 +36,7 @@ And how can it live forever this time? Last time it was sold, and then shut down
 
 ---
 
-## Timeline
+<h2 id="timeline">Timeline</h2>
 
 <figure class="wx-timeline">
 <pre><span class="wx-tl-cmd">$ wx timeline --from 2026-11-26</span>
